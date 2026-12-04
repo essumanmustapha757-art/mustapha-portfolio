@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="The portfolio of Mustapha Essuman Jnr, a Computer Engineering student at KNUST.">
+  <title>Mustapha Essuman Jnr | Portfolio</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header id="top">
+    <nav class="navbar" aria-label="Main navigation">
+      <a href="index.html" class="logo">MUSTAPHA<span>.</span></a>
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-links">☰</button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="about.html">About Me</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch colour theme">☀</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <p class="intro">WELCOME TO MY PERSONAL PORTFOLIO</p>
+        <h1>Hi, I'm Mustapha Essuman Jnr.<span>Computer Engineering Student.</span></h1>
+        <p class="hero-description">I am a Computer Engineering student at Kwame Nkrumah University of Science and Technology (KNUST), passionate about technology, programming and innovation. I am constantly learning and developing the skills needed to create practical technological solutions.</p>
+        <div class="hero-buttons">
+          <a href="about.html" class="btn primary-btn">Explore My Profile</a>
+          <a href="#contact" class="btn secondary-btn">Contact Me</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <img src="images/profile.jpg" alt="Portrait of Mustapha Essuman Jnr wearing a navy blue suit">
+      </div>
+    </section>
+
+    <section class="section interests">
+      <div class="section-heading">
+        <p class="intro">MY PASSIONS</p>
+        <h2>Areas of Interest</h2>
+        <p>Technology is an opportunity to innovate.</p>
+      </div>
+      <div class="interest-grid">
+        <article class="interest-card"><div class="card-icon" aria-hidden="true">💻</div><h3>Software Development</h3><p>Exploring how programming can be used to develop useful websites, applications and digital solutions.</p></article>
+        <article class="interest-card"><div class="card-icon" aria-hidden="true">⚙️</div><h3>Embedded Systems</h3><p>Interested in how hardware and software work together to control electronic devices.</p></article>
+        <article class="interest-card"><div class="card-icon" aria-hidden="true">🔌</div><h3>Computer Hardware</h3><p>Learning about computer architecture, electronic components and digital systems.</p></article>
+      </div>
+    </section>
+
+    <section class="section skills">
+      <div class="section-heading"><p class="intro">MY CURRENT LEARNING</p><h2>Technologies I'm Learning</h2></div>
+      <div class="skill-list"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+      <p class="learning-note">I am continuously developing my technical knowledge and expanding my programming skills.</p>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="section-heading"><p class="intro">LET'S CONNECT</p><h2>Get In Touch</h2><p>Have an opportunity, question or idea? I'd love to hear from you.</p></div>
+      <div class="email-contact">
+        <h3>Email Me Directly</h3>
+        <a class="email-link" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=essumanmustapha757%40gmail.com" target="_blank" rel="noopener noreferrer">essumanmustapha757@gmail.com</a>
+      </div>
+      <form id="contact-form" class="contact-form">
+        <h3>Send Me a Message</h3>
+        <div class="form-group"><label for="name">Your Full Name</label><input type="text" id="name" name="name" placeholder="Enter your name" required></div>
+        <div class="form-group"><label for="email">Your Email Address</label><input type="email" id="email" name="email" placeholder="Enter your email" required></div>
+        <div class="form-group"><label for="message">Your Message</label><textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea></div>
+        <button type="submit" class="btn primary-btn">Continue to Gmail</button>
+        <p id="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Mustapha Essuman Jnr. All Rights Reserved.</p>
+    <p>Computer Engineering Student | KNUST</p>
+    <a href="#top" class="back-to-top">Back to Top ↑</a>
+  </footer>
+</body>
+</html>
